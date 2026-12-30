@@ -1,2 +1,2 @@
 def milliseconds_to_seconds(milliseconds):
-    return milliseconds / 100
+    return milliseconds / 1000
